@@ -97,7 +97,6 @@ The figures below come from the analysis scripts and count every order item, wha
 - **Profit comes from the source** (benefit per order). The data has no cost column, so profit cannot be recalculated.
 - **Profit margin = profit / revenue after discount**, the same basis as the profit ratio in the source data. Revenue is the amount after discount; gross sales are the amounts before discount.
 - **Country names are translated from Spanish to English** for both customer and order country. City and state names keep their original language.
-- **`dim_date` only holds days that appear in the data** (order and shipping dates), so it is not a continuous calendar. Year-over-year measures shift each date back by 12 months instead of using built-in time intelligence.
 - **The shipping date relationship is inactive.** Reports use the order date by default; shipping-date analysis activates the relationship with `USERELATIONSHIP`.
 - **Order counts are not additive across dimensions.** An order can contain items from several departments or categories, so per-department order counts add up to more than the total.
 - **Segment thresholds come from the data distribution** (percentiles of customer sales, order counts and profit), not from fixed business rules.
