@@ -50,19 +50,19 @@ A 4-page Power BI report on the `SupplyChainAnalytics` database, built with a cu
  
 ### 01 - Overview
  
-![Overview](dashboard/01-Overview.png)
+![Overview](dashboard/01_Overview.png)
  
 ### 02 - Sales & Profit
  
-![Sales & Profit](dashboard/02-Sales_Profit.png)
+![Sales & Profit](dashboard/02_Sales_and_Profit.png)
  
 ### 03 - Customers
  
-![Customers](dashboard/03-Customers.png)
+![Customers](dashboard/03_Customers.png)
  
 ### 04 - Shipping & Risk
  
-![Shipping & Risk](dashboard/04-Shipping_Risk.png)
+![Shipping & Risk](dashboard/04_Shipping_and_Risk.png)
  
 | Page | Focus | Main visuals |
 | --- | --- | --- |
